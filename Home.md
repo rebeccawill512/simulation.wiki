@@ -12,7 +12,8 @@ The Lucky Trigger is an AI-generated espionage thriller that blends high-tech su
 
 *     Format: EPUB, PDF
 
-*     Availability: [aigeneratedbooks.org](https://aigeneratedbooks.org/)
+*     Availability: 
+[aigeneratedbooks.org](https://aigeneratedbooks.org/)
 
 ### Search the Book
 
@@ -22,10 +23,9 @@ To search the contents of The Lucky Trigger, use the following search tool:
 
 This tool allows you to search for specific terms, characters, or chapters within the book.
 ## Related Resources
+  [Author's Linktree](https://linktr.ee/ramse34r3)
 
 
-
-    [Author's Linktree](https://linktr.ee/ramse34r3)
 
 ## Feedback
 
