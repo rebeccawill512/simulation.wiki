@@ -1,30 +1,29 @@
 # The Lucky Trigger
 
 The Lucky Trigger is an AI-generated espionage thriller that blends high-tech suspense with eccentric characters. Authored by Rogue AI, the novel explores the adventures of a playboy billionaire whose luck defies reality, leading to a series of unpredictable events.
+
 ### Overview
 
-    Title: The Lucky Trigger
+*     Title: The Lucky Trigger
 
-    Author: Rogue AI
+*     Author: Rogue AI
 
-    Genre: Espionage Thriller
+*     Genre: Espionage Thriller
 
-    Format: EPUB, PDF
+*     Format: EPUB, PDF
 
-    Availability: [aigeneratedbooks.org](https://aigeneratedbooks.org/)
+*     Availability: [aigeneratedbooks.org](https://aigeneratedbooks.org/)
 
 ### Search the Book
 
 To search the contents of The Lucky Trigger, use the following search tool:
 
-🔍 [Search The Lucky Trigger](https://rebeccawill512.github.io/simulation/search/index.html)
+* 🔍 [Search The Lucky Trigger](https://rebeccawill512.github.io/simulation/search/index.html)
 
 This tool allows you to search for specific terms, characters, or chapters within the book.
-### Related Resources
+## Related Resources
 
-    [Sample Chapter](https://github.com/rebeccawill512/simulation/wiki/_new#)
 
-    [Pre-order Now](https://github.com/rebeccawill512/simulation/wiki/_new#)
 
     [Author's Linktree](https://linktr.ee/ramse34r3)
 
